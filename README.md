@@ -1,42 +1,36 @@
 # AI Document Reader
 
-An intelligent document reader with OCR, RAG (Retrieval-Augmented Generation), and question-answering capabilities.
+A full-stack application that uses OCR and RAG (Retrieval-Augmented Generation) to extract and query text from uploaded documents. Upload images or scanned documents, then ask questions about their content.
 
-## Features
+## Completion Progress
 
-- **OCR**: Extract text from document images
-- **RAG Pipeline**: Split text, create embeddings, and build a vector store
-- **QA System**: Ask questions about uploaded documents
-- **Web Frontend**: Simple UI for uploading and querying documents
+![Progress](https://progress-bar.dev/50)
 
 ## Tech Stack
 
-- **Backend**: FastAPI (Python)
-- **Frontend**: HTML, CSS, JavaScript
-- **AI**: OCR, Embeddings, Vector Store, LLM-based QA
+- **Python FastAPI** - Backend API server
+- **OCR** - Text extraction from images
+- **RAG Pipeline** - Text chunking, embedding, and retrieval
+- **Vector Store** - Semantic search over document chunks
+- **Vanilla JS/HTML/CSS** - Frontend interface
+- **Python** - Machine learning and NLP components
 
-## Setup
+## Features Implemented
 
-1. Create and activate virtual environment:
-   ```
-   python -m venv venv
-   .\venv\Scripts\activate
-   ```
+- Document upload via REST API
+- OCR-based text extraction from images
+- Text splitting into semantic chunks
+- Vector store creation for similarity search
+- Question-answering chain over document content
+- Clean frontend interface for file upload and Q&A
 
-2. Install dependencies:
-   ```
-   pip install -r requirements.txt
-   ```
+## Future Scope
 
-3. Run the server:
-   ```
-   uvicorn backend.main:app --reload
-   ```
-
-4. Open `frontend/index.html` in a browser.
-
-## Usage
-
-1. Upload a document image
-2. Wait for processing
-3. Ask questions about the document content
+- Support for PDF, DOCX, and other document formats
+- Multi-document querying and comparison
+- Document summarization
+- Highlight and annotate extracted text
+- Batch document processing
+- User authentication and document history
+- Mobile-responsive frontend redesign
+- On-premise vs cloud OCR switching
